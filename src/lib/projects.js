@@ -41,7 +41,8 @@ export const projects = [
     fullDesc: "A discography and music site for Hand of Fall, an instrumental metal project blending thall metal, black metal, horror soundtracks, dark ambient, and video game music. The project is written and produced by my twin brother Daniel Tobin, with me contributing songwriting more recently. The site has dedicated pages for every album, EP, and single, a video gallery, an about page, and a contact form. Click here to listen.",
     tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
     status: 'complete',
-    thumbnail: '/images/hand-of-fall-thumbnail.png',
+    thumbnail: '/images/hand-of-fall-thumbnail.jpeg',
+    thumbnailPosition: '38% 30%',
     features: [
       'Dynamic release pages for every album, EP, and single',
       'Video gallery page',

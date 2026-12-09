@@ -37,6 +37,7 @@ export default function ProjectCard({ project }) {
           fill
           sizes="(min-width: 768px) 340px, 280px"
           className="object-cover transition-transform duration-500 group-hover:scale-110"
+          style={{ objectPosition: project.thumbnailPosition || '50% 50%' }}
         />
         <div
           className="thumb-overlay absolute inset-0"

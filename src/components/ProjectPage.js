@@ -37,6 +37,7 @@ export default function ProjectPage({ project }) {
           sizes="(min-width: 768px) 768px, 100vw"
           priority
           className="object-cover"
+          style={{ objectPosition: project.thumbnailPosition || '50% 50%' }}
         />
       </div>
 
