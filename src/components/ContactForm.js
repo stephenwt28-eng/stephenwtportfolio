@@ -6,7 +6,7 @@ import { Send, Copy, Check } from 'lucide-react';
 const CONTACT_EMAIL = 'stephenwt28@gmail.com';
 
 export default function ContactForm() {
-  const [form, setForm] = useState({ name: '', email: '', message: '' });
+  const [form, setForm] = useState({ name: '', email: '', message: '', company: '' });
   const [status, setStatus] = useState('idle'); // idle | sending | sent | error
   const [errorMsg, setErrorMsg] = useState('');
   const [copied, setCopied] = useState(false);
@@ -26,7 +26,7 @@ export default function ContactForm() {
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || 'Something went wrong.');
       setStatus('sent');
-      setForm({ name: '', email: '', message: '' });
+      setForm({ name: '', email: '', message: '', company: '' });
     } catch (err) {
       setStatus('error');
       setErrorMsg(err.message || 'Something went wrong.');
@@ -54,6 +54,16 @@ export default function ContactForm() {
   return (
     <div>
       <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+        <input
+          type="text"
+          name="company"
+          value={form.company}
+          onChange={handleChange}
+          tabIndex={-1}
+          autoComplete="off"
+          aria-hidden="true"
+          style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', overflow: 'hidden' }}
+        />
         <div>
           <label htmlFor="name" className="font-label text-[11px] text-[var(--muted-dim)] block mb-2">Name</label>
           <input

@@ -3,9 +3,32 @@ import { NextResponse } from 'next/server';
 
 const CONTACT_EMAIL = 'stephenwt28@gmail.com';
 
+const RATE_LIMIT_WINDOW_MS = 10 * 60 * 1000;
+const RATE_LIMIT_MAX = 3;
+// Resets per cold start since it's serverless — a soft deterrent, not a hard guarantee.
+const submissionsByIp = new Map();
+
+function isRateLimited(ip) {
+  const now = Date.now();
+  const recent = (submissionsByIp.get(ip) || []).filter((t) => now - t < RATE_LIMIT_WINDOW_MS);
+  recent.push(now);
+  submissionsByIp.set(ip, recent);
+  return recent.length > RATE_LIMIT_MAX;
+}
+
 export async function POST(request) {
   try {
-    const { name, email, message } = await request.json();
+    const { name, email, message, company } = await request.json();
+
+    // Honeypot: hidden from real users, bots fill every field they find.
+    if (company) {
+      return NextResponse.json({ success: true });
+    }
+
+    const ip = request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown';
+    if (isRateLimited(ip)) {
+      return NextResponse.json({ error: 'Too many messages sent. Try again later.' }, { status: 429 });
+    }
 
     if (!name || !email || !message) {
       return NextResponse.json({ error: 'All fields are required.' }, { status: 400 });

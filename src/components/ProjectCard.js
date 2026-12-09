@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowUpRight } from 'lucide-react';
 
 const statusLabel = {
@@ -30,10 +31,12 @@ export default function ProjectCard({ project }) {
       style={{ '--card-glow': glow }}
     >
       <div className="relative h-40 md:h-48 overflow-hidden">
-        <img
+        <Image
           src={project.thumbnail}
           alt={project.title}
-          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+          fill
+          sizes="(min-width: 768px) 340px, 280px"
+          className="object-cover transition-transform duration-500 group-hover:scale-110"
         />
         <div
           className="thumb-overlay absolute inset-0"

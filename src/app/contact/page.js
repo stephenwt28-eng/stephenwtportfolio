@@ -2,7 +2,7 @@ import ContactForm from '@/components/ContactForm';
 
 export const metadata = {
   title: 'Contact | Stephen Tobin',
-  description: 'Get in touch with Stephen Tobin for full-time roles or freelance work.',
+  description: 'Get in touch with me if you are hiring for full-time roles or if you just want your own site built for you!',
 };
 
 export default function ContactPage() {
@@ -26,7 +26,7 @@ export default function ContactPage() {
         <p className="text-sm md:text-base text-[var(--muted)] leading-relaxed mb-4">
           I completed a full-stack web development bootcamp, then started building. Learning
           Tracker is a solo Next.js and Supabase app with authentication and row-level
-          security, and the cat food delivery app is a React and Node project. I also
+          security, and the cat food delivery app is a React and Vite project. I also
           stabilized and deployed VisionManager, a collaborative optical-store management
           platform built primarily by a teammate, tracking down missing database tables,
           row-level security gaps, and broken flows along the way.

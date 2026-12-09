@@ -35,23 +35,21 @@ export const projects = [
     linkText: 'Click here'
   },
   {
-    id: 'learning-tracker',
-    title: 'Learning Tracker',
-    shortDesc: 'A private dashboard where the user tracks learning topics, progress, and confidence.',
-    fullDesc: 'A full-stack learning tracker built with Next.js and Supabase. Users register, log in, and manage their own learning entries — tracking topics, categories, status (Not Started/Learning/Practicing/Completed), confidence level (Low/Medium/High), notes, and study dates. Each user only sees their own data via Row Level Security. Click here if you want to stay on top of your game with a brand-new regimen to keep you grounded!',
-    tech: ['Next.js', 'Supabase', 'Tailwind CSS'],
+    id: 'hand-of-fall-music',
+    title: 'Hand of Fall',
+    shortDesc: 'Discography and music site for Hand of Fall, an instrumental metal project.',
+    fullDesc: "A discography and music site for Hand of Fall, an instrumental metal project blending thall metal, black metal, horror soundtracks, dark ambient, and video game music. The project is written and produced by my twin brother Daniel Tobin, with me contributing songwriting more recently. The site has dedicated pages for every album, EP, and single, a video gallery, an about page, and a contact form. Click here to listen.",
+    tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
     status: 'complete',
-    thumbnail: '/images/learningtracker_thumbnail.png',
+    thumbnail: '/images/hand-of-fall-thumbnail.png',
     features: [
-      'User registration and login with Supabase Auth',
-      'Create learning entries with topic, category, status, confidence, notes, and study date',
-      'List all learning entries for the logged-in user',
-      'Edit and update existing entries',
-      'Delete entries',
-      'Row Level Security — each user only sees their own data',
-      'Protected dashboard with session management'
+      'Dynamic release pages for every album, EP, and single',
+      'Video gallery page',
+      'Contact form powered by Resend',
+      'Custom typography and dark, atmospheric visual design matching the project\'s tone',
+      'Album cover art optimized at build time with sharp'
     ],
-    liveUrl: 'https://learning-tracker-ten-nu.vercel.app/',
+    liveUrl: 'https://hand-of-fall-music.vercel.app/',
     linkText: 'Click here'
   },
   {
@@ -77,23 +75,5 @@ export const projects = [
     features: [
       'Coming soon.'
     ]
-  },
-  {
-    id: 'hand-of-fall-music',
-    title: 'Hand of Fall',
-    shortDesc: 'Discography and music site for Hand of Fall, an instrumental metal project.',
-    fullDesc: "A discography and music site for Hand of Fall, an instrumental metal project blending thall metal, black metal, horror soundtracks, dark ambient, and video game music. The project is written and produced by my twin brother Daniel Tobin, with me contributing songwriting more recently. The site has dedicated pages for every album, EP, and single, a video gallery, an about page, and a contact form. Click here to listen.",
-    tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
-    status: 'complete',
-    thumbnail: '',
-    features: [
-      'Dynamic release pages for every album, EP, and single',
-      'Video gallery page',
-      'Contact form powered by Resend',
-      'Custom typography and dark, atmospheric visual design matching the project\'s tone',
-      'Album cover art optimized at build time with sharp'
-    ],
-    liveUrl: 'https://hand-of-fall-music.vercel.app/',
-    linkText: 'Click here'
   }
 ];

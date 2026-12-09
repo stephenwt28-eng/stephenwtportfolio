@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowLeft, ChevronRight } from 'lucide-react';
 
 const statusLabel = {
@@ -29,17 +30,24 @@ export default function ProjectPage({ project }) {
       </div>
 
       <div className="relative w-full h-56 md:h-80 mb-10 overflow-hidden rounded-sm border border-[var(--border)]">
-        <img src={project.thumbnail} alt={project.title} className="w-full h-full object-cover" />
+        <Image
+          src={project.thumbnail}
+          alt={project.title}
+          fill
+          sizes="(min-width: 768px) 768px, 100vw"
+          priority
+          className="object-cover"
+        />
       </div>
 
       <p className="text-base md:text-lg text-[var(--muted)] leading-relaxed mb-12">
         {project.liveUrl ? (
           <>
-            {project.fullDesc.split('Click here')[0]}
+            {project.fullDesc.split(project.linkText)[0]}
             <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="text-[var(--accent)] hover:underline">
-              Click here
+              {project.linkText}
             </a>
-            {project.fullDesc.split('Click here')[1]}
+            {project.fullDesc.split(project.linkText)[1]}
           </>
         ) : (
           project.fullDesc

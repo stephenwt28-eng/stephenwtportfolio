@@ -7,7 +7,7 @@ export default function Home() {
   return (
     <div>
       {/* Hero */}
-      <section className="min-h-screen flex flex-col justify-center px-6 md:px-12 max-w-5xl mx-auto">
+      <section className="pt-28 min-h-screen flex flex-col justify-center px-6 md:px-12 max-w-5xl mx-auto">
         <div className="flex flex-col md:flex-row items-center gap-10 md:gap-16">
           {/* Text */}
           <div className="flex-1 animate-fade-up">
@@ -27,7 +27,7 @@ export default function Home() {
               <Link href="#projects" className="inline-flex items-center gap-2 bg-gradient-to-br from-[var(--accent)] to-[#2bb85f] text-black px-6 py-3 rounded-lg text-sm font-medium hover:brightness-110 transition">
                 View Projects <ArrowRight size={16} />
               </Link>
-              <a href="https://github.com/stephenwt28-eng" target="_blank" className="inline-flex items-center gap-2 border border-[var(--border)] text-[var(--foreground)] px-6 py-3 rounded-lg text-sm font-medium hover:bg-[var(--card-bg)] transition">
+              <a href="https://github.com/stephenwt28-eng" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border border-[var(--border)] text-[var(--foreground)] px-6 py-3 rounded-lg text-sm font-medium hover:bg-[var(--card-bg)] transition">
                 GitHub <ExternalLink size={16} />
               </a>
             </div>

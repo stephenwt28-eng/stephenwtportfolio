@@ -23,8 +23,8 @@ export default function Footer() {
           <div>
             <h4 className="font-label text-[11px] mb-4 text-[var(--muted-dim)]">Connect</h4>
             <div className="flex flex-col gap-2.5">
-              <a href="https://github.com/stephenwt28-eng" target="_blank" className="text-sm text-[var(--muted)] hover:text-[var(--foreground)] transition">GitHub</a>
-              <a href="https://www.linkedin.com/in/stephen-tobin-46a462276/" target="_blank" className="text-sm text-[var(--muted)] hover:text-[var(--foreground)] transition">LinkedIn</a>
+              <a href="https://github.com/stephenwt28-eng" target="_blank" rel="noopener noreferrer" className="text-sm text-[var(--muted)] hover:text-[var(--foreground)] transition">GitHub</a>
+              <a href="https://www.linkedin.com/in/stephen-tobin-46a462276/" target="_blank" rel="noopener noreferrer" className="text-sm text-[var(--muted)] hover:text-[var(--foreground)] transition">LinkedIn</a>
             </div>
           </div>
         </div>
