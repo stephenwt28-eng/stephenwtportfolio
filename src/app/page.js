@@ -30,9 +30,6 @@ export default function Home() {
               <a href="https://github.com/stephenwt28-eng" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border border-[var(--border)] text-[var(--foreground)] px-6 py-3 rounded-lg text-sm font-medium hover:bg-[var(--card-bg)] transition">
                 GitHub <ExternalLink size={16} />
               </a>
-              <a href="https://salazars-pro-finishes.vercel.app/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border border-[var(--border)] text-[var(--foreground)] px-6 py-3 rounded-lg text-sm font-medium hover:bg-[var(--card-bg)] transition">
-                Salazar's Pro Finishes <ExternalLink size={16} />
-              </a>
             </div>
           </div>
 
