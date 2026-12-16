@@ -56,25 +56,33 @@ export const projects = [
   {
     id: 'salazars-pro-finishes',
     title: "Salazar's Pro Finishes",
-    shortDesc: 'Coming soon.',
-    fullDesc: 'Coming soon.',
+    shortDesc: 'Marketing site for a San Diego painting and finishing business.',
+    fullDesc: "A marketing site for Salazar's Pro Finishes, a painting and finishing business in San Diego, CA specializing in kitchen cabinet finishes, outdoor woodwork, and furniture. I worked solo as designer and developer, from the initial client meeting through design and build — a sliding photo hero on the home page, dedicated service galleries with a full-screen lightbox, and a navy/black/white brand palette set in Playfair Display and Inter per the client's request. Click here to see it live.",
     tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
-    status: 'coming-soon',
+    status: 'complete',
     thumbnail: '/images/salazarsprofinishes_thumbnail.png',
     features: [
-      'Coming soon.'
-    ]
+      'Auto-sliding home hero with one photo per service category, dot controls, and a reduced-motion fallback',
+      'Service galleries (Kitchens, Outdoors, Furniture) with a sliding lightbox, keyboard controls, and touch-friendly navigation',
+      'Custom navy/black/white brand palette with Playfair Display and Inter typography',
+      'Responsive layout with a mobile menu',
+      'Node + sharp script to convert client photos into optimized WebP images',
+      'Schema.org structured data for local search visibility',
+      'All business info centralized in one data file for easy client updates'
+    ],
+    liveUrl: 'https://salazars-pro-finishes.vercel.app/',
+    linkText: 'Click here'
   },
   {
-    id: 'untitled-project',
-    title: 'Untitled Project',
-    shortDesc: 'Coming soon.',
-    fullDesc: 'Coming soon.',
+    id: '211-monroe',
+    title: '211 Monroe',
+    shortDesc: 'A community website for a trailer park, suggested by my aunt.',
+    fullDesc: "A community website for 211 Monroe, a trailer park community — a project my aunt suggested I take on. It's early in development, with the site and its features still taking shape.",
     tech: [],
-    status: 'coming-soon',
+    status: 'development',
     thumbnail: '/images/callingme_ifeelitcoursingthroughtheinside.png',
     features: [
-      'Coming soon.'
+      'Feature set still being defined as the build progresses'
     ]
   }
 ];
